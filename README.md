@@ -16,6 +16,7 @@ and building real-world applications.
 - Sales Savvy – Full-Stack E-commerce Application
 - Stockwise - Product management system.
 - Fixflow - complaint management
+- Payment-Integration-System(Stripe)- payment processing & payment validation
 
 ### 📚 Currently Learning
 - Advanced Java
