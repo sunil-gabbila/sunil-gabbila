@@ -47,7 +47,7 @@ and building real-world applications.
 
 ### 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/sunil-gabbila2003
-- GitHub: https://github.com/sunilgabbila
+- GitHub: https://github.com/sunil-gabbila
 - Bibucket: https://bitbucket.org/sunil-gabbila_2003/workspace/overview/
 
 ---
